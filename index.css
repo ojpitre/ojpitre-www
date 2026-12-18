@@ -6,72 +6,67 @@ a:visited {
 }
 
 body {
-    font-family: 'Lucidia', sans-serif;
+    font-family: 'Lucida', sans-serif;
     background-color: #ffffff;
+    background: url(icons/background-jeanolivierpitre.png) no-repeat center center fixed;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;
     color: #101010;
     text-align: left;
     padding-left: 5%;
     padding-top: 5%;
 }
 
-body {
-    background: url(icons/background-jeanolivierpitre.png) no-repeat center center fixed;
-    -webkit-background-size: cover;
-    -moz-background-size: cover;
-    -o-background-size: cover;
-    background-size: cover;
- }
-
 /* desktop  */
-@media only screen 
-and (min-width: 1080px) {
-    .myname {       
+@media only screen and (min-width: 1080px) {
+    .myname {
         font-size: 120px;
         text-align: left;
     }
-    .mytitle {       
+
+    .mytitle {
         font-size: 90px;
         text-align: left;
     }
 
-    .img-social img{
+    .img-social img {
         margin-top: 5px; /*to have the space above the image*/
         margin-right: 5px; /*to have the space under the image*/
         width: 100px;
         height: 100px;
     }
 
-    .img-badge img{
-        margin-top: 5px; /*to have the space above the image*/       
+    .img-badge img {
+        margin-top: 5px; /*to have the space above the image*/
         width: 120px;
         height: 120px;
     }
 }
 
 /* mobile  */
-@media (min-width: 320px)
-and (max-width: 1080px) {
-    .myname {       
+@media (min-width: 320px) and (max-width: 1080px) {
+    .myname {
         font-size: 120px;
         text-align: left;
     }
-    .mytitle {       
+
+    .mytitle {
         font-size: 90px;
         text-align: left;
     }
-    
-    .img-social img{
+
+    .img-social img {
         margin-top: 10px; /*to have the space above the image*/
         margin-right: 10px; /*to have the space under the image*/
         width: 70px;
         height: 70px;
     }
 
-    .img-badge img{
+    .img-badge img {
         margin-top: 10px; /*to have the space above the image*/
         width: 90px;
         height: 90px;
     }
 }
-
-
